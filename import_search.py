@@ -3,7 +3,7 @@ import unicodedata
 import pandas as pd
 import streamlit as st
 
-CSV_PATH = "questions.csv"  # ご自身のCSVパスに合わせてください
+CSV_PATH = "question.csv"  # ご自身のCSVパスに合わせてください
 
 
 def normalize_answer(text: str) -> str:
