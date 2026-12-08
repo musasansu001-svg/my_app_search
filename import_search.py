@@ -3,7 +3,7 @@ import unicodedata
 import pandas as pd
 import streamlit as st
 
-CSV_PATH = "question.csv"  # ご自身のCSVパスに合わせてください
+CSV_PATH = "questions.csv"  # ご自身のCSVパスに合わせてください
 
 
 def normalize_answer(text: str) -> str:
@@ -166,3 +166,23 @@ if st.session_state.get("graded_result"):
             if item["explanation"]:
                 st.markdown("**解説**")
                 st.write(item["explanation"])
+
+# =====================================
+# YouTube・noteへのリンク
+# =====================================
+
+st.divider()
+
+st.subheader("📚 むさの算数学習コンテンツ")
+
+st.markdown(
+    """
+    ### 🎥 YouTube  
+    学校別の予想問題の解説動画を投稿してます
+    [中学受験 塾 by むさ](https://www.youtube.com/channel/UCLRSIwS6mGemdKWtP71rI5Q) 
+
+    ### 📖 note　
+    学校別の予想問題、解答用紙、解答、解説を記載してます
+    [むさの中学受験算数教材](https://note.com/musasansu_001)
+    """
+)
